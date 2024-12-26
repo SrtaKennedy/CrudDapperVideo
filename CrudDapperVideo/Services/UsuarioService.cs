@@ -29,7 +29,14 @@ namespace CrudDapperVideo.Services
                     response.Status = false;
                     return response;
                 }
+
+                // Transformando do Mapper
+
+                //response.Dados = usuariosBanco;
+                //response.Mensagem = "Usuários encontrados com sucesso!";
             }
+
+            return response;
         }
     }
 }
